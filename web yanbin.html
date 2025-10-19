@@ -1,0 +1,77 @@
+<!doctype html>
+.avatar{width:100%;text-align:center}
+.avatar .img{width:180px;height:180px;margin:0 auto;border-radius:50%;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px;color:white;box-shadow:0 8px 30px rgba(124,58,237,0.2)}
+.avatar .img img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%}
+.name{margin-top:14px;text-align:center}
+.name h1{margin:6px 0;font-size:22px;font-weight:700}
+.meta{color:var(--muted);font-size:14px}
+
+
+.about h2{margin-top:0}
+.lead{color:var(--muted);font-size:15px;line-height:1.6}
+
+
+.contact-info div{margin-bottom:6px;font-size:15px}
+.label{color:var(--muted)}
+
+
+.socials{display:flex;gap:10px;justify-content:center;margin-top:14px}
+.socials a{color:white;text-decoration:none;padding:8px 14px;border-radius:999px;background:linear-gradient(90deg,var(--accent1),var(--accent2));font-size:14px;font-weight:600;transition:transform .2s ease}
+.socials a:hover{transform:translateY(-4px)}
+
+
+footer{text-align:center;color:var(--muted);margin-top:22px;font-size:13px}
+
+
+@media (max-width:880px){
+.hero{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="hero">
+<aside class="card">
+<div class="avatar">
+<div class="img">LC</div>
+<div class="name">
+<h1>LƯU THÀNH CHUNG</h1>
+<div class="meta">Nam • 01/10/2000</div>
+</div>
+</div>
+
+
+<div class="contact-info" style="margin-top:18px">
+<div><span class="label">Địa chỉ:</span> TDP Đại Quang, Phường Xuân Hoà, Vĩnh Phúc</div>
+<div><span class="label">SĐT:</span> 0987 654 321</div>
+<div><span class="label">Email:</span> luuthanhchung2000@example.com</div>
+</div>
+
+
+<div class="socials">
+<a href="https://www.facebook.com/" target="_blank">Facebook</a>
+<a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+<a href="https://zalo.me/" target="_blank">Zalo</a>
+</div>
+</aside>
+
+
+<main>
+<section class="card about">
+<h2>Giới thiệu bản thân</h2>
+<p class="lead">Xin chào! Tôi là <strong>Lưu Thành Chung</strong>, sinh ngày 01/10/2000. Tôi yêu thích công nghệ, lập trình và sáng tạo nội dung số. Với tinh thần học hỏi không ngừng, tôi mong muốn được làm việc trong môi trường năng động để phát triển kỹ năng và đóng góp giá trị thực tiễn cho cộng đồng.</p>
+<p class="lead">Tôi là người kiên trì, có trách nhiệm và luôn cố gắng mang lại kết quả tốt nhất trong mọi việc mình làm. Ngoài công việc, tôi yêu thích âm nhạc, thể thao và khám phá công nghệ mới.</p>
+</section>
+
+
+<footer>
+© <span id="year"></span> Lưu Thành Chung — Thiết kế hài hòa & giao diện bắt mắt
+</footer>
+</main>
+</div>
+</div>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
